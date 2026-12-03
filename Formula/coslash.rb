@@ -8,11 +8,11 @@ class Coslash < Formula
   # `brew audit` rejects url/sha256 inside on_arm/on_intel, so the architecture
   # is resolved here instead.
   if Hardware::CPU.arm?
-    url "https://github.com/centauri-ai/coslash/releases/download/v0.5.2/coslash_v0.5.2_darwin_arm64.tar.gz"
-    sha256 "59d98199b77fb82fb42d823f5475a8ea62bff0c0a7eeb90d4fba89c9eb8f9af0"
+    url "https://github.com/centauri-ai/coslash/releases/download/v0.5.3/coslash_v0.5.3_darwin_arm64.tar.gz"
+    sha256 "b17be6bd7af573f0fbcb0104901de6b122dda8e039bd56a2538d684d7cc1acba"
   else
-    url "https://github.com/centauri-ai/coslash/releases/download/v0.5.2/coslash_v0.5.2_darwin_amd64.tar.gz"
-    sha256 "5587f8be062a472d57b68a5ae146d0c0a339daf7de0e0b4984084ffa257e1187"
+    url "https://github.com/centauri-ai/coslash/releases/download/v0.5.3/coslash_v0.5.3_darwin_amd64.tar.gz"
+    sha256 "a334b199c27787b5967ee9432e02f0a54759c98c465d8b145b515c3de3ef2e60"
   end
 
   def install
